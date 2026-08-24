@@ -1,0 +1,11 @@
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Core\bin\Release\net10.0\SAE.Pdf.Core.deps.json
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Core\bin\Release\net10.0\SAE.Pdf.Core.dll
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Core\bin\Release\net10.0\SAE.Pdf.Core.pdb
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Core\obj\Release\net10.0\SAE.Pdf.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Core\obj\Release\net10.0\SAE.Pdf.Core.AssemblyInfoInputs.cache
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Core\obj\Release\net10.0\SAE.Pdf.Core.AssemblyInfo.cs
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Core\obj\Release\net10.0\SAE.Pdf.Core.csproj.CoreCompileInputs.cache
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Core\obj\Release\net10.0\SAE.Pdf.Core.dll
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Core\obj\Release\net10.0\refint\SAE.Pdf.Core.dll
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Core\obj\Release\net10.0\SAE.Pdf.Core.pdb
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Core\obj\Release\net10.0\ref\SAE.Pdf.Core.dll

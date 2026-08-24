@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/SAE.Pdf.Demo/SAE.Pdf.Demo.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/SAE.Pdf.Core/SAE.Pdf.Core.csproj" />
+    <Project Path="src/SAE.Pdf.Data/SAE.Pdf.Data.csproj" />
+    <Project Path="src/SAE.Pdf.Expressions/SAE.Pdf.Expressions.csproj" />
+    <Project Path="src/SAE.Pdf.Fiscal/SAE.Pdf.Fiscal.csproj" />
+    <Project Path="src/SAE.Pdf.Layout/SAE.Pdf.Layout.csproj" />
+    <Project Path="src/SAE.Pdf.Rendering/SAE.Pdf.Rendering.csproj" />
+    <Project Path="src/SAE.Pdf/SAE.Pdf.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SAE.Pdf.Tests/SAE.Pdf.Tests.csproj" />
+  </Folder>
+</Solution>

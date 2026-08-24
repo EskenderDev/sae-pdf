@@ -1,0 +1,138 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SAE.Pdf.Demo/1.0.0": {
+        "dependencies": {
+          "SAE.Pdf": "1.0.0",
+          "SAE.Pdf.Fiscal": "1.0.0"
+        },
+        "runtime": {
+          "SAE.Pdf.Demo.dll": {}
+        }
+      },
+      "SAE.Pdf/1.0.0": {
+        "dependencies": {
+          "SAE.Pdf.Core": "1.0.0",
+          "SAE.Pdf.Data": "1.0.0",
+          "SAE.Pdf.Expressions": "1.0.0",
+          "SAE.Pdf.Layout": "1.0.0",
+          "SAE.Pdf.Rendering": "1.0.0"
+        },
+        "runtime": {
+          "SAE.Pdf.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "SAE.Pdf.Core/1.0.0": {
+        "runtime": {
+          "SAE.Pdf.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "SAE.Pdf.Data/1.0.0": {
+        "dependencies": {
+          "SAE.Pdf.Core": "1.0.0",
+          "SAE.Pdf.Expressions": "1.0.0"
+        },
+        "runtime": {
+          "SAE.Pdf.Data.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "SAE.Pdf.Expressions/1.0.0": {
+        "runtime": {
+          "SAE.Pdf.Expressions.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "SAE.Pdf.Fiscal/1.0.0": {
+        "dependencies": {
+          "SAE.Pdf": "1.0.0"
+        },
+        "runtime": {
+          "SAE.Pdf.Fiscal.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "SAE.Pdf.Layout/1.0.0": {
+        "dependencies": {
+          "SAE.Pdf.Core": "1.0.0"
+        },
+        "runtime": {
+          "SAE.Pdf.Layout.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "SAE.Pdf.Rendering/1.0.0": {
+        "dependencies": {
+          "SAE.Pdf.Core": "1.0.0"
+        },
+        "runtime": {
+          "SAE.Pdf.Rendering.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SAE.Pdf.Demo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SAE.Pdf/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SAE.Pdf.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SAE.Pdf.Data/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SAE.Pdf.Expressions/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SAE.Pdf.Fiscal/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SAE.Pdf.Layout/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SAE.Pdf.Rendering/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

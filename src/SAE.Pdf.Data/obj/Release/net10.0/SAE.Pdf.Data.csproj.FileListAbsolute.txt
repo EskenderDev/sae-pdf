@@ -1,0 +1,17 @@
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Data\bin\Release\net10.0\SAE.Pdf.Data.deps.json
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Data\bin\Release\net10.0\SAE.Pdf.Data.dll
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Data\bin\Release\net10.0\SAE.Pdf.Data.pdb
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Data\bin\Release\net10.0\SAE.Pdf.Core.dll
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Data\bin\Release\net10.0\SAE.Pdf.Expressions.dll
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Data\bin\Release\net10.0\SAE.Pdf.Core.pdb
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Data\bin\Release\net10.0\SAE.Pdf.Expressions.pdb
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Data\obj\Release\net10.0\SAE.Pdf.Data.csproj.AssemblyReference.cache
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Data\obj\Release\net10.0\SAE.Pdf.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Data\obj\Release\net10.0\SAE.Pdf.Data.AssemblyInfoInputs.cache
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Data\obj\Release\net10.0\SAE.Pdf.Data.AssemblyInfo.cs
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Data\obj\Release\net10.0\SAE.Pdf.Data.csproj.CoreCompileInputs.cache
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Data\obj\Release\net10.0\SAE.Pdf..619F3953.Up2Date
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Data\obj\Release\net10.0\SAE.Pdf.Data.dll
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Data\obj\Release\net10.0\refint\SAE.Pdf.Data.dll
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Data\obj\Release\net10.0\SAE.Pdf.Data.pdb
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Data\obj\Release\net10.0\ref\SAE.Pdf.Data.dll

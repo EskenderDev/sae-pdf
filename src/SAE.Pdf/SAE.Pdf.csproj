@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\SAE.Pdf.Core\SAE.Pdf.Core.csproj" />
+    <ProjectReference Include="..\SAE.Pdf.Layout\SAE.Pdf.Layout.csproj" />
+    <ProjectReference Include="..\SAE.Pdf.Rendering\SAE.Pdf.Rendering.csproj" />
+    <ProjectReference Include="..\SAE.Pdf.Expressions\SAE.Pdf.Expressions.csproj" />
+    <ProjectReference Include="..\SAE.Pdf.Data\SAE.Pdf.Data.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

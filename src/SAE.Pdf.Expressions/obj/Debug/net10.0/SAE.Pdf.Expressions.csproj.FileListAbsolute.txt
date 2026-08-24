@@ -1,0 +1,11 @@
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Expressions\obj\Debug\net10.0\SAE.Pdf.Expressions.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Expressions\obj\Debug\net10.0\SAE.Pdf.Expressions.AssemblyInfoInputs.cache
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Expressions\obj\Debug\net10.0\SAE.Pdf.Expressions.AssemblyInfo.cs
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Expressions\obj\Debug\net10.0\SAE.Pdf.Expressions.csproj.CoreCompileInputs.cache
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Expressions\bin\Debug\net10.0\SAE.Pdf.Expressions.deps.json
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Expressions\bin\Debug\net10.0\SAE.Pdf.Expressions.dll
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Expressions\bin\Debug\net10.0\SAE.Pdf.Expressions.pdb
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Expressions\obj\Debug\net10.0\SAE.Pdf.Expressions.dll
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Expressions\obj\Debug\net10.0\refint\SAE.Pdf.Expressions.dll
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Expressions\obj\Debug\net10.0\SAE.Pdf.Expressions.pdb
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Expressions\obj\Debug\net10.0\ref\SAE.Pdf.Expressions.dll

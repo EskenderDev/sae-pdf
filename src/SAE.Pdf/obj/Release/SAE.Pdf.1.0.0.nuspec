@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>SAE.Pdf</id>
+    <version>1.0.0</version>
+    <authors>SAE.Pdf</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net10.0">
+        <dependency id="SAE.Pdf.Core" version="1.0.0" exclude="Build,Analyzers" />
+        <dependency id="SAE.Pdf.Data" version="1.0.0" exclude="Build,Analyzers" />
+        <dependency id="SAE.Pdf.Expressions" version="1.0.0" exclude="Build,Analyzers" />
+        <dependency id="SAE.Pdf.Layout" version="1.0.0" exclude="Build,Analyzers" />
+        <dependency id="SAE.Pdf.Rendering" version="1.0.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="D:\Proyectos\SAE.Pdf\src\SAE.Pdf\bin\Release\net10.0\SAE.Pdf.dll" target="lib\net10.0\SAE.Pdf.dll" />
+  </files>
+</package>

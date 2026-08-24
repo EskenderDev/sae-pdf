@@ -1,0 +1,15 @@
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Layout\obj\Debug\net10.0\SAE.Pdf.Layout.csproj.AssemblyReference.cache
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Layout\obj\Debug\net10.0\SAE.Pdf.Layout.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Layout\obj\Debug\net10.0\SAE.Pdf.Layout.AssemblyInfoInputs.cache
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Layout\obj\Debug\net10.0\SAE.Pdf.Layout.AssemblyInfo.cs
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Layout\obj\Debug\net10.0\SAE.Pdf.Layout.csproj.CoreCompileInputs.cache
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Layout\bin\Debug\net10.0\SAE.Pdf.Layout.deps.json
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Layout\bin\Debug\net10.0\SAE.Pdf.Layout.dll
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Layout\bin\Debug\net10.0\SAE.Pdf.Layout.pdb
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Layout\bin\Debug\net10.0\SAE.Pdf.Core.dll
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Layout\bin\Debug\net10.0\SAE.Pdf.Core.pdb
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Layout\obj\Debug\net10.0\SAE.Pdf..3ECF648C.Up2Date
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Layout\obj\Debug\net10.0\SAE.Pdf.Layout.dll
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Layout\obj\Debug\net10.0\refint\SAE.Pdf.Layout.dll
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Layout\obj\Debug\net10.0\SAE.Pdf.Layout.pdb
+D:\Proyectos\SAE.Pdf\src\SAE.Pdf.Layout\obj\Debug\net10.0\ref\SAE.Pdf.Layout.dll

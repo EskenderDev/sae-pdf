@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SAE.Pdf.Rendering/1.0.0": {
+        "dependencies": {
+          "SAE.Pdf.Core": "1.0.0"
+        },
+        "runtime": {
+          "SAE.Pdf.Rendering.dll": {}
+        }
+      },
+      "SAE.Pdf.Core/1.0.0": {
+        "runtime": {
+          "SAE.Pdf.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SAE.Pdf.Rendering/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SAE.Pdf.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
