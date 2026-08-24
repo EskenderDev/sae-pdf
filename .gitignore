@@ -1,0 +1,45 @@
+# Bin and Obj (compiled artifacts)
+/bin/
+/obj/
+
+# Debug files
+*.pdb
+*.mdb
+
+# Runtime config and deps
+*.runtimeconfig.json
+*.deps.json
+
+# NuGet packages directory (if present)
+/packages/
+
+# Coverage reports
+**/*.coverage.*
+*.coverlet.*testrunadapter*.xml
+
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.user
+*.ide
+
+# EditorConfig (usually committed, but if generated)
+.editorconfig
+
+# XUnit
+*Tests.xunit
+
+# Office Open XML
+docProps/
+
+# Backup files
+*~
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# PDFs generated (keep only source - though we have demo PDFs tracked)
+# Uncomment if you don't want generated PDFs in repo:
+# demo-*.pdf
+# *.pdf
